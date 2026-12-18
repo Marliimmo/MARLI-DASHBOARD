@@ -1,0 +1,29 @@
+.container {
+  padding: 20px 30px 60px 22%;
+  color: #fff;
+  .aide { color: #bbb; font-size: 13px; margin: 4px 0 12px; }
+  .periodes { display: flex; gap: 8px; margin: 10px 0 24px;
+    button { background: #2a2a2a; color: #fff; border: 1px solid #555; border-radius: 100px; padding: 8px 16px; cursor: pointer; }
+    .actif { background: #c9824f; border-color: #c9824f; color: #fff; }
+  }
+  .chiffres { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 12px;
+    div { background: #2a2a2a; border-radius: 8px; padding: 16px 22px; min-width: 170px; display: flex; flex-direction: column; }
+    strong { font-size: 34px; font-weight: 400; }
+    span { color: #bbb; font-size: 13px; }
+  }
+  .grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 1100px; }
+  .bloc { background: #2a2a2a; border-radius: 8px; padding: 16px 20px;
+    h3 { margin: 0 0 6px; font-size: 17px; font-weight: 500; }
+  }
+  .ligne { display: grid; grid-template-columns: minmax(0, 1.3fr) 1fr 34px; align-items: center; gap: 10px; padding: 6px 0; font-size: 14px; }
+  .nom { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .barre { height: 10px; background: #1e1e1e; border-radius: 10px; overflow: hidden;
+    span { display: block; height: 100%; background: #c9824f; border-radius: 10px; }
+  }
+  .n { text-align: right; }
+}
+@media (max-width: 900px) {
+  .container { padding: 20px 16px 60px;
+    .grille { grid-template-columns: 1fr; }
+  }
+}
