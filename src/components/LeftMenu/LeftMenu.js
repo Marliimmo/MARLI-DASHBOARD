@@ -10,6 +10,7 @@ import {
   faStar,
   faEnvelope,
   faNewspaper, // ✅ NOUVELLE ICÔNE
+  faCalendarCheck,
 } from '@fortawesome/free-solid-svg-icons'
 import { useState } from 'react'
 import Cookies from 'js-cookie'
@@ -86,6 +87,18 @@ function LeftMenu() {
               <div>
                 <FontAwesomeIcon icon={faEnvelope} />
                 <span className={styles.menuTitle}>Messages</span>
+              </div>
+            </NavLink>
+
+            <NavLink
+              className={({ isActive }) =>
+                isActive ? `link_active` : 'link_menu'
+              }
+              to='/visites/'
+            >
+              <div>
+                <FontAwesomeIcon icon={faCalendarCheck} />
+                <span className={styles.menuTitle}>Visites</span>
               </div>
             </NavLink>
 

@@ -1,0 +1,69 @@
+.container {
+  padding: 20px 30px 60px 22%;
+  color: #fff;
+  .compteur { margin-left: 10px; font-size: 14px; background: #c9824f; border-radius: 100px; padding: 3px 12px; vertical-align: middle; }
+  .onglets, .filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 20px;
+    button { background: #2a2a2a; color: #fff; border: 1px solid #555; border-radius: 100px; padding: 8px 16px; cursor: pointer; }
+    .actif { background: #fff; color: #000; }
+  }
+  .onglets button { border-radius: 6px; font-size: 15px; }
+  .info { color: #bbb; }
+  a { color: #9fd3ff; }
+
+  .carte { background: #2a2a2a; border-left: 4px solid #c9824f; border-radius: 8px; padding: 18px 22px; margin-bottom: 16px; max-width: 860px; }
+  .confirmee { border-left-color: green; }
+  .proposee { border-left-color: #4a8fd6; }
+  .refusee, .annulee { border-left-color: #555; opacity: 0.75; }
+  .entete { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 13px; }
+  .badge { text-transform: uppercase; letter-spacing: 1px; }
+  .date { color: #aaa; }
+  .alerte { background: #8a5a00; border-radius: 4px; padding: 2px 8px; }
+  .creneau { margin: 10px 0 2px; font-size: 22px; font-weight: 400; &::first-letter { text-transform: uppercase; } }
+  .propose { margin: 2px 0; color: #9fc6ef; }
+  .bien { margin: 4px 0 12px; color: #ccc; }
+  .colonnes { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; }
+  h4 { margin: 0 0 4px; font-size: 17px; }
+  .contact { margin: 0; line-height: 1.6; }
+  .projet { list-style: none; margin: 0; padding: 0; line-height: 1.7;
+    span { display: inline-block; min-width: 120px; color: #999; }
+  }
+  .texte { background: #1e1e1e; padding: 10px 12px; border-radius: 6px; white-space: pre-line; margin: 10px 0 0; }
+  .zoneActions { margin-top: 16px;
+    textarea { width: 100%; box-sizing: border-box; min-height: 64px; background: #1e1e1e; color: #fff; border: 1px solid #555; border-radius: 6px; padding: 10px; font-family: inherit; }
+  }
+  .autre { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; margin-top: 10px;
+    label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #bbb; }
+    input { background: #1e1e1e; color: #fff; border: 1px solid #555; border-radius: 6px; padding: 8px; color-scheme: dark; }
+  }
+  .actions { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+  button { background: #fff; color: #000; border: 0; border-radius: 100px; padding: 8px 16px; cursor: pointer; font-size: 14px;
+    &:disabled { opacity: 0.5; cursor: wait; }
+  }
+  .confirmer { background: green; color: #fff; }
+  .refuser, .supprimer { background: #a33; color: #fff; }
+  .erreur { color: #ffb4a8; }
+  .historique { margin-top: 14px; color: #aaa; font-size: 13px;
+    summary { cursor: pointer; }
+    ul { margin: 8px 0; padding-left: 18px; }
+    .supprimer { margin-top: 6px; font-size: 12px; padding: 6px 12px; }
+  }
+
+  .reglages { max-width: 760px; background: #2a2a2a; border-radius: 8px; padding: 20px 24px;
+    h4 { margin: 24px 0 4px; }
+    input, select { background: #1e1e1e; color: #fff; border: 1px solid #555; border-radius: 6px; padding: 8px; font-family: inherit; color-scheme: dark; }
+  }
+  .case { display: flex; gap: 10px; align-items: center; font-size: 16px; }
+  .grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px;
+    label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #bbb; }
+  }
+  .jour { display: grid; grid-template-columns: 110px 1fr; align-items: center; gap: 10px; margin: 8px 0; }
+  .fermes { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .puce { background: #1e1e1e; border-radius: 100px; padding: 4px 6px 4px 12px; display: inline-flex; align-items: center; gap: 6px;
+    button { background: none; color: #fff; padding: 2px 6px; }
+  }
+}
+@media (max-width: 900px) {
+  .container { padding: 20px 16px 60px;
+    .colonnes, .grille { grid-template-columns: 1fr; }
+  }
+}
